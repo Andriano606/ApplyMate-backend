@@ -29,6 +29,9 @@ gem "mission_control-jobs"
 # Authorization
 gem "pundit"
 
+# JWT for API authentication
+gem "jwt"
+
 # Authentication
 gem "bcrypt", "~> 3.1.7"
 

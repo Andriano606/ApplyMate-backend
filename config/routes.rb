@@ -7,6 +7,10 @@ Rails.application.routes.draw do
 
   mount MissionControl::Jobs::Engine, at: "/jobs"
 
+  post "/auth/google", to: "auth#google"
+  delete "/auth/sign_out", to: "auth#sign_out"
+  get "/me", to: "users#me"
+
   # Defines the root path route ("/")
   # root "posts#index"
 end
